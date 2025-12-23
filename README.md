@@ -38,7 +38,7 @@ Early stopping is used to prevent overfitting based on validation accuracy.
 
 The model achieves the following performance on held-out test data:
 
-- **Test accuracy: 91.6%**
+- **Test accuracy: 92.6%**
 
 Training converges smoothly and early stopping typically triggers after ~200–300 epochs,
 indicating good generalisation without overfitting.
